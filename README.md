@@ -16,8 +16,8 @@ models, and predict the label of new text — all in the browser, no coding need
 
 ## Quick start
 ```bash
-git clone https://github.com/<https://github.com/abhishekbkambar-ak>/classiflix.git
-cd classiflix
+git clone https://github.com/abhishekbkambar-ak/Classiflix.git
+cd Classiflix
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
