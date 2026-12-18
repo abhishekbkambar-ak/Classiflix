@@ -1,4 +1,7 @@
 # 🎬 Classiflix
+🔗 **Live demo:** https://classiflix-abhishek.streamlit.app
+
+![Classiflix screenshot](screenshot.png)
 
 A Netflix-style web app that teaches a computer to **sort text into groups**.
 Upload a table with a text column and a label column, compare several machine-learning
